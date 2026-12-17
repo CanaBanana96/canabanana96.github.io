@@ -48,3 +48,4 @@ h3{font-size:18px;margin:0 0 8px}
 .contact{padding-bottom:40px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 0;border-top:1px solid var(--line);margin-top:40px}
 @media (max-width:640px){.nav nav a{margin-left:14px;font-size:14px}.timeline li{grid-template-columns:1fr;gap:4px}}
+.card.headline{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}

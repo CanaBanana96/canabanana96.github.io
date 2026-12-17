@@ -22,7 +22,7 @@
   <section class="hero">
     <p class="eyebrow">Data Engineering</p>
     <h1>Asher Greatorex</h1>
-    <p class="lead">MS Business Analytics &amp; AI student at UT Dallas with 5+ years of industry data experience, now focused on data engineering. I build batch pipelines on Hadoop, design relational schemas in PostgreSQL and MySQL, and write tested, idempotent Python ingestion code.</p>
+    <p class="lead">MS Business Analytics &amp; AI student at UT Dallas with 5+ years of industry data experience, now focused on data engineering. I build multi-source ETL into PostgreSQL warehouses and Hadoop batch pipelines with tested, rerunnable Python code.</p>
     <div class="cta">
       <a class="btn primary" href="#projects">See projects</a>
       <a class="btn" href="https://github.com/CanaBanana96">GitHub</a>
@@ -34,6 +34,15 @@
   <section id="projects">
     <h2>Projects</h2>
     <div class="grid">
+
+      <article class="card featured headline">
+        <div class="tag">Capstone</div>
+        <h3>Ponte: Customer Experience Analytics Platform <span class="muted">(solo)</span></h3>
+        <p>A Python ETL that integrates 462K MySQL rows, 102K MongoDB documents and CSV files into a PostgreSQL star schema with 4 fact and 8 dimension tables. Loads are incremental and all-or-nothing: watermarks and file hashes pull only changed data, upserts block duplicates, and failed runs roll back. 8 data-quality rules route bad records to a quarantine table, source and warehouse reconcile exactly, and 30 of 30 automated tests pass. A local Llama NL-to-SQL assistant validates the SQL it generates and runs it only on a read-only account.</p>
+        <div class="flow"><span>MySQL · MongoDB · CSV</span><span>Incremental Python ETL</span><span>DQ rules + quarantine</span><span>Postgres star schema</span><span>FastAPI · React</span></div>
+        <ul class="chips"><li>Python</li><li>MySQL</li><li>MongoDB</li><li>PostgreSQL</li><li>Star schema</li><li>pytest</li><li>FastAPI</li><li>React</li></ul>
+        <p class="links"><span class="muted" id="ponte-link">Repo coming soon</span> <span class="muted">· Fall 2026</span></p>
+      </article>
 
       <article class="card featured wip">
         <div class="tag">In progress</div>
@@ -122,7 +131,7 @@
     </ul>
     <h2 class="sub">Education</h2>
     <ul class="edu">
-      <li><strong>MS, Business Analytics &amp; Artificial Intelligence</strong> · The University of Texas at Dallas · Jan 2026 – Dec 2027 (expected) · GPA 3.6<br><span>Coursework: Big Data (Hadoop), Database Foundations, Applied AI, Business Analytics with R, Advanced Statistics</span></li>
+      <li><strong>MS, Business Analytics &amp; Artificial Intelligence</strong> · The University of Texas at Dallas · Jan 2026 – Dec 2027 (expected) · GPA 3.6<br><span>Coursework: Big Data (Hadoop), Advanced Databases, Database Foundations, Applied AI, Business Analytics with R, Advanced Statistics</span></li>
       <li><strong>MBA</strong> · GEMS B School, Bangalore · Oct 2022 · GPA 3.68</li>
     </ul>
   </section>
@@ -131,9 +140,9 @@
     <h2>Skills</h2>
     <div class="skills">
       <div><h3>Languages</h3><p>Python · SQL · R · TypeScript / JavaScript</p></div>
-      <div><h3>Data engineering</h3><p>ETL / ELT · batch pipelines · Hadoop (HDFS, Hive, Pig, Impala, Sqoop) · data modeling · schema migrations · data validation</p></div>
-      <div><h3>Databases</h3><p>PostgreSQL (Supabase, Neon) · MySQL · Qdrant</p></div>
-      <div><h3>Engineering &amp; deployment</h3><p>Git · GitHub Actions · pytest · FastAPI · Render · Vercel</p></div>
+      <div><h3>Data engineering</h3><p>ETL / ELT · incremental loads · star schemas · data quality · Hadoop (HDFS, Hive, Pig, Impala, Sqoop)</p></div>
+      <div><h3>Databases</h3><p>PostgreSQL (Supabase, Neon) · MySQL · MongoDB · Qdrant</p></div>
+      <div><h3>Engineering &amp; deployment</h3><p>Git · GitHub Actions · pytest · FastAPI · React · Render · Vercel</p></div>
       <div><h3>BI &amp; analytics</h3><p>Power BI · Tableau · pandas · Excel</p></div>
     </div>
   </section>
