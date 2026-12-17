@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asher Greatorex · Data Engineering Portfolio</title>
+<meta name="description" content="Asher Greatorex: data engineering projects, pipelines and experience. MS Business Analytics & AI, UT Dallas.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">AG</a>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">Data Engineering · Dallas, TX</p>
+    <h1>Asher Greatorex</h1>
+    <p class="lead">I build pipelines that turn messy sources into data people can trust. MS in Business Analytics &amp; AI at UT Dallas (Dec 2027), with five years of analytics and data work across ETL, SQL modeling and BI.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See projects</a>
+      <a class="btn" href="https://github.com/CanaBanana96">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/asher-greatorex">LinkedIn</a>
+    </div>
+    <p class="note">Open to Summer 2027 data engineering internships.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+
+      <article class="card featured wip">
+        <div class="tag">In progress</div>
+        <h3>Auto Financials Pipeline</h3>
+        <p>An ELT pipeline for SEC XBRL financials of ten US auto companies. Python extracts and loads raw facts, dbt models them into staging, intermediate and star-schema marts with tests, Airflow schedules the run, and Terraform provisions the BigQuery target. Runs locally on DuckDB in CI.</p>
+        <div class="flow"><span>SEC XBRL API</span><span>Python E/L</span><span>DuckDB · BigQuery</span><span>dbt marts</span><span>Airflow DAG</span></div>
+        <ul class="chips"><li>Airflow</li><li>dbt</li><li>Terraform</li><li>BigQuery</li><li>DuckDB</li><li>GitHub Actions</li></ul>
+        <p class="links"><span class="muted">Repo coming soon</span></p>
+      </article>
+
+      <article class="card featured">
+        <h3>Trucking Driver-Risk Big Data Pipeline</h3>
+        <p>A Hadoop pipeline that lands raw telematics and driver files in HDFS, transforms them with Pig and HCatalog, models them in Hive and queries them with Impala, then feeds a Power BI risk dashboard. A Python validation script checks every output table against the source: 9 of 9 match. Flags 457 risky events across 100 drivers.</p>
+        <div class="flow"><span>Raw files</span><span>HDFS</span><span>Pig · HCatalog</span><span>Hive · Impala</span><span>Power BI</span></div>
+        <ul class="chips"><li>Hadoop</li><li>Hive</li><li>Pig</li><li>Impala</li><li>Python</li><li>Power BI</li></ul>
+        <p class="links"><span class="muted">BUAN 6346 Big Data, Fall 2026</span></p>
+      </article>
+
+      <article class="card featured">
+        <h3>10-K Analyst</h3>
+        <p>Question answering over 20 annual reports from ten US auto companies. An idempotent ingestion pipeline splits filings by Item, chunks and embeds them into Qdrant; exact figures come from SEC XBRL data. Five LangGraph pipelines, from simple RAG to an agent with Postgres memory, behind a FastAPI back end, with tests for every build stage.</p>
+        <div class="flow"><span>10-K filings</span><span>Ingest</span><span>Qdrant</span><span>LangGraph agent</span><span>FastAPI · Streamlit</span></div>
+        <ul class="chips"><li>Python</li><li>LangGraph</li><li>Qdrant</li><li>Postgres</li><li>FastAPI</li><li>pytest</li></ul>
+        <p class="links"><a href="https://github.com/CanaBanana96/10-K-Analyst-Application">GitHub →</a></p>
+      </article>
+
+      <article class="card">
+        <h3>Crow Museum Interactive Map</h3>
+        <p>An interactive collection map backed by Supabase Postgres: schema managed through 69 migrations, database grants, audit checks, and 220 catalogued objects, delivered with a live handover.</p>
+        <ul class="chips"><li>Postgres</li><li>Supabase</li><li>React</li><li>TypeScript</li><li>Vercel</li></ul>
+        <p class="links"><span class="muted">Aug–Oct 2026 · private repo</span></p>
+      </article>
+
+      <article class="card">
+        <h3>Banking Database</h3>
+        <p>A MySQL banking system built by a team of five. I owned the stored procedures, transaction audit trail, peer-to-peer payments and fraud flags.</p>
+        <ul class="chips"><li>MySQL</li><li>Stored procedures</li><li>Data modeling</li></ul>
+        <p class="links"><span class="muted">BUAN 6320, Spring 2026</span></p>
+      </article>
+
+      <article class="card">
+        <h3>Investment Guru</h3>
+        <p>Hackathon app for everyday investors: a plain-language portfolio dashboard, health score and what-if rebalancing, with live market data from a small Node server.</p>
+        <ul class="chips"><li>React</li><li>Node.js</li><li>Firebase</li><li>Yahoo Finance API</li></ul>
+        <p class="links"><a href="https://github.com/CanaBanana96/Investment-Guru">GitHub →</a></p>
+      </article>
+
+      <article class="card">
+        <h3>GAIA//FORGE</h3>
+        <p>A personal automation system in Python and SQLite, run by GitHub Actions, with secret-scanning hooks and architecture decision records.</p>
+        <ul class="chips"><li>Python</li><li>SQLite</li><li>GitHub Actions</li><li>CI</li></ul>
+        <p class="links"><span class="muted">Personal project</span></p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li>
+        <div class="when">Sep 2022 – Dec 2025</div>
+        <div><h3>IT Implementations Data Analyst · Ferns Fine Foods</h3>
+        <p>Integrated large sales and customer datasets with SQL and R, cutting manual ETL effort by 60% and raising data accuracy to 98%. Built automated Power BI dataflows for demand forecasting and KPI reporting.</p></div>
+      </li>
+      <li>
+        <div class="when">Dec 2023 – Feb 2024</div>
+        <div><h3>Freelance Data &amp; Web Consultant · Step Up Consulting</h3>
+        <p>Built analytics solutions in Python, JavaScript and Power BI, plus regression models for operations and supply-chain KPIs.</p></div>
+      </li>
+      <li>
+        <div class="when">Jan 2020 – Jul 2022</div>
+        <div><h3>Project Coordinator · Extentia Information Technology</h3>
+        <p>Coordinated a Salesforce implementation using Python scripts and SQL views, reducing workflow delays by 50%.</p></div>
+      </li>
+    </ol>
+    <h2 class="sub">Education</h2>
+    <ul class="edu">
+      <li><strong>MS, Business Analytics &amp; Artificial Intelligence</strong> · The University of Texas at Dallas · expected Dec 2027</li>
+      <li><strong>MBA</strong> · GEMS B School, Bangalore · 2022</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Pipelines</h3><p>ETL / ELT · Hadoop (HDFS, Hive, Pig, Impala) · data validation · Airflow and dbt (building now)</p></div>
+      <div><h3>Storage &amp; warehousing</h3><p>Postgres · MySQL · BigQuery (building now) · DuckDB · SQLite · Qdrant</p></div>
+      <div><h3>Languages</h3><p>Python · SQL · R · JavaScript / TypeScript</p></div>
+      <div><h3>Infra &amp; practice</h3><p>Terraform (building now) · GitHub Actions · pytest · Git · FastAPI</p></div>
+      <div><h3>BI</h3><p>Power BI · Excel · Streamlit</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>The fastest way to reach me is email or LinkedIn.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:asher.greatorex1996@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/asher-greatorex">LinkedIn</a>
+      <a class="btn" href="https://github.com/CanaBanana96">GitHub</a>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Asher Greatorex</footer>
+</body>
+</html>
